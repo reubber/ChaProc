@@ -1,0 +1,4 @@
+<Bindings>
+	<Binding name="CLICK ChaProcUseButton:LeftButton" header="CHAPROC" category="ADDONS">
+	</Binding>
+</Bindings>
