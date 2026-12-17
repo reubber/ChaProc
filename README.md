@@ -4,7 +4,7 @@
 
 <h1 align="center">ChaProc</h1>
 
-<p align="center">A <b>WoW: Forever</b> addon for <b>Rogues</b>: an Aion-style proc on the right side of the screen that reminds you to drink <b>Thistle Tea</b> (+100 energy) when your energy runs low.</p>
+<p align="center">A <b>WoW: Forever</b> addon for <b>Rogues</b>: an Clickable-skill-style proc on the right side of the screen that reminds you to drink <b>Thistle Tea</b> (+100 energy) when your energy runs low.</p>
 
 ## How it works
 
