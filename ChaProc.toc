@@ -1,9 +1,10 @@
-## Interface: 16001
+## Interface: 16001, 16002
 ## Title: ChaProc |cffffd100(Rogue)|r
 ## Notes: Aion-style proc on the right side of the screen to drink Thistle Tea when energy is low.
 ## Author: Reubber Sousa
-## Version: 1.2.0
+## Version: @project-version@
 ## SavedVariables: ChaProcDB
 ## IconTexture: Interface\Icons\INV_Drink_Milk_05
+## Category: Combat
 
 ChaProc.lua

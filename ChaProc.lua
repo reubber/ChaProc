@@ -74,6 +74,7 @@ end
 local function GetName(id)
     local n
     if C_Item and C_Item.GetItemNameByID then n = C_Item.GetItemNameByID(id) end
+    if not n and C_Item and C_Item.GetItemInfo then n = C_Item.GetItemInfo(id) end
     if not n and GetItemInfo then n = GetItemInfo(id) end
     return n
 end
@@ -583,9 +584,11 @@ local function HandleSlash(msg)
     if cmd == "" or cmd == "help" then
         ShowHelp()
     elseif cmd == "options" or cmd == "config" then
+        local opened = false
         if ns.settingsCategory and Settings and Settings.OpenToCategory then
-            Settings.OpenToCategory(ns.settingsCategory:GetID())
-        else
+            opened = pcall(Settings.OpenToCategory, ns.settingsCategory:GetID())
+        end
+        if not opened then
             Print("options panel unavailable on this client, use the commands (/chaproc help).")
         end
     elseif cmd == "move" then
