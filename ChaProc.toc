@@ -1,6 +1,6 @@
 ## Interface: 16001, 16002
-## Title: ChaProc |cffffd100(Rogue)|r
-## Notes: Aion-style proc on the right side of the screen to drink Thistle Tea when energy is low.
+## Title: ChaProc |cffffd100- Thistle Tea Reminder|r
+## Notes: Thistle Tea reminder for Rogues: a clickable proc on the right side of the screen when your energy runs low.
 ## Author: Reubber Sousa
 ## Version: @project-version@
 ## SavedVariables: ChaProcDB

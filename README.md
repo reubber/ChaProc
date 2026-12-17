@@ -2,9 +2,9 @@
   <img src="https://wow.zamimg.com/images/wow/icons/large/inv_drink_milk_05.jpg" alt="ChaProc icon" width="64" height="64">
 </p>
 
-<h1 align="center">ChaProc</h1>
+<h1 align="center">ChaProc – Thistle Tea Reminder</h1>
 
-<p align="center">A <b>WoW: Forever</b> addon for <b>Rogues</b>: an Clickable-skill-style proc on the right side of the screen that reminds you to drink <b>Thistle Tea</b> (+100 energy) when your energy runs low.</p>
+<p align="center">A <b>Thistle Tea</b> reminder for <b>Rogues</b> in <b>WoW: Forever</b>: a clickable-skill-style proc on the right side of the screen that reminds you to drink <b>Thistle Tea</b> (+100 energy) when your energy runs low.</p>
 
 ## How it works
 
